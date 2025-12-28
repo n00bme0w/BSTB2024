@@ -1,0 +1,5 @@
+if(EXISTS "/home/eric/code/bustub/out/Debug/test/trie_test[1]_tests.cmake")
+  include("/home/eric/code/bustub/out/Debug/test/trie_test[1]_tests.cmake")
+else()
+  add_test(trie_test_NOT_BUILT trie_test_NOT_BUILT)
+endif()

@@ -1,0 +1,5 @@
+if(EXISTS "/home/eric/code/bustub/out/Debug/test/arc_replacer_performance_test[1]_tests.cmake")
+  include("/home/eric/code/bustub/out/Debug/test/arc_replacer_performance_test[1]_tests.cmake")
+else()
+  add_test(arc_replacer_performance_test_NOT_BUILT arc_replacer_performance_test_NOT_BUILT)
+endif()

@@ -1,0 +1,41 @@
+{
+	"abstract" : true,
+	"backtrace" : 1,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_library"
+		],
+		"files" : 
+		[
+			"third_party/argparse/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 18,
+				"parent" : 0
+			}
+		]
+	},
+	"codemodelVersion" : 
+	{
+		"major" : 2,
+		"minor" : 9
+	},
+	"id" : "argparse::@5e3f0d60e5d5aa247f47",
+	"name" : "argparse",
+	"paths" : 
+	{
+		"build" : "third_party/argparse",
+		"source" : "third_party/argparse"
+	},
+	"sources" : [],
+	"type" : "INTERFACE_LIBRARY"
+}

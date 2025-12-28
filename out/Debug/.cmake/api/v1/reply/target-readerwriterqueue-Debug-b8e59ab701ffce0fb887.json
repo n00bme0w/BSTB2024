@@ -1,0 +1,41 @@
+{
+	"abstract" : true,
+	"backtrace" : 1,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_library"
+		],
+		"files" : 
+		[
+			"third_party/readerwriterqueue/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 6,
+				"parent" : 0
+			}
+		]
+	},
+	"codemodelVersion" : 
+	{
+		"major" : 2,
+		"minor" : 9
+	},
+	"id" : "readerwriterqueue::@b9ec147c5cd430bd500e",
+	"name" : "readerwriterqueue",
+	"paths" : 
+	{
+		"build" : "third_party/readerwriterqueue",
+		"source" : "third_party/readerwriterqueue"
+	},
+	"sources" : [],
+	"type" : "INTERFACE_LIBRARY"
+}

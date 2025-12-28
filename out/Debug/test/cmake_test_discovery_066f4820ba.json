@@ -1,0 +1,47 @@
+{
+  "tests": 7,
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "BufferPoolManagerTest",
+      "tests": 7,
+      "testsuite": [
+        {
+          "name": "VeryBasicTest",
+          "file": "\/home\/eric\/code\/bustub\/test\/buffer\/buffer_pool_manager_test.cpp",
+          "line": 32
+        },
+        {
+          "name": "PagePinEasyTest",
+          "file": "\/home\/eric\/code\/bustub\/test\/buffer\/buffer_pool_manager_test.cpp",
+          "line": 63
+        },
+        {
+          "name": "PagePinMediumTest",
+          "file": "\/home\/eric\/code\/bustub\/test\/buffer\/buffer_pool_manager_test.cpp",
+          "line": 161
+        },
+        {
+          "name": "PageAccessTest",
+          "file": "\/home\/eric\/code\/bustub\/test\/buffer\/buffer_pool_manager_test.cpp",
+          "line": 240
+        },
+        {
+          "name": "ContentionTest",
+          "file": "\/home\/eric\/code\/bustub\/test\/buffer\/buffer_pool_manager_test.cpp",
+          "line": 278
+        },
+        {
+          "name": "DeadlockTest",
+          "file": "\/home\/eric\/code\/bustub\/test\/buffer\/buffer_pool_manager_test.cpp",
+          "line": 320
+        },
+        {
+          "name": "EvictableTest",
+          "file": "\/home\/eric\/code\/bustub\/test\/buffer\/buffer_pool_manager_test.cpp",
+          "line": 360
+        }
+      ]
+    }
+  ]
+}
